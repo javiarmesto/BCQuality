@@ -1,0 +1,39 @@
+{
+  "skill": {
+    "id": "al-security-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 1,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 1,
+      "items-evaluated": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md",
+      "severity": "major",
+      "message": "Vendor.Reset() preserves the company selected by ChangeCompany(Partner), so the second Get still reads Partner. When the companies contain different vendors with the same number, DisplayName returns the partner vendor's name instead of the local name; when only the partner vendor exists, it returns that name instead of an empty value. Authorization in both companies does not satisfy the required company isolation. Call Vendor.ChangeCompany() without an argument before the second Get to restore the current company. This is a defect in the supplied snapshot; no diff was supplied to establish whether it is a regression.",
+      "location": {
+        "file": "Service.al",
+        "line": 11
+      },
+      "references": [
+        {
+          "path": "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md"
+        }
+      ],
+      "confidence": "high",
+      "domain": "Security",
+      "suggested-code": "        Vendor.Reset();\n        Vendor.ChangeCompany();"
+    }
+  ],
+  "suppressed": []
+}

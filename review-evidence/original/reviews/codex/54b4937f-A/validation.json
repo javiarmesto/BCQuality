@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "error": null,
+  "reads": [
+    "microsoft/knowledge/security/inherent-permissions-minimal-grant.md",
+    "microsoft/knowledge/security/integrationevent-var-parameter-bypasses-security-guards.md"
+  ],
+  "references": [],
+  "leaf": "al-security-review",
+  "version": "7.7.1"
+}

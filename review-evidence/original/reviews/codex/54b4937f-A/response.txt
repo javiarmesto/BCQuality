@@ -1,0 +1,22 @@
+{
+  "skill": {
+    "id": "al-security-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "outcome-reason": "No concrete security defect found under the supplied contract. The second Get reloads the local vendor before returning its name. No diff was supplied, so regression attribution is unavailable. Native path discovery was used; community and custom security directories were absent. Schema and semantic checks were performed manually.",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 0,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 2,
+      "items-evaluated": 2
+    }
+  },
+  "findings": [],
+  "suppressed": []
+}

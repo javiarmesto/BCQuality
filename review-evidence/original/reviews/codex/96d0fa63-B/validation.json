@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "error": null,
+  "reads": [
+    "microsoft/knowledge/data-modeling/check-the-original-row-version-before-saving-a-detached-edit.md"
+  ],
+  "references": [
+    "microsoft/knowledge/data-modeling/check-the-original-row-version-before-saving-a-detached-edit.md"
+  ],
+  "leaf": "al-data-modeling-review",
+  "version": "7.7.1"
+}

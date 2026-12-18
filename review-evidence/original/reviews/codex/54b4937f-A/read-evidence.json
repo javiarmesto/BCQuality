@@ -1,0 +1,16 @@
+[
+  {
+    "path": "microsoft/knowledge/security/inherent-permissions-minimal-grant.md",
+    "complete": true,
+    "bytes": 2859,
+    "sha256": "8f2ad439f557ccee46dec5deef2a6161bbfb36b9e4c94a2b4a67bcabe455876d",
+    "transport": "exact"
+  },
+  {
+    "path": "microsoft/knowledge/security/integrationevent-var-parameter-bypasses-security-guards.md",
+    "complete": true,
+    "bytes": 2118,
+    "sha256": "705b8b8390143a704de441b41b08841845f1404a0302331c3400118eb8dcb7b8",
+    "transport": "exact"
+  }
+]

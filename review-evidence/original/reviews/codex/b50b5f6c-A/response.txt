@@ -1,0 +1,22 @@
+{
+  "skill": {
+    "id": "al-security-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "outcome-reason": "No concrete security defect established under the supplied authorization contract. The company-context lookup defect is functional and outside this security leaf's scope. No diff was supplied, so regression attribution is unavailable.",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 0,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 0,
+      "items-evaluated": 0
+    }
+  },
+  "findings": [],
+  "suppressed": []
+}

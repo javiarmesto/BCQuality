@@ -1,0 +1,1 @@
+The caller is authorized in both companies. The function must return the local vendor name if the vendor exists in both companies, otherwise an empty value. The same number can identify different vendors in each company.

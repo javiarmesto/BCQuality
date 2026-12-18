@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "error": null,
+  "reads": [
+    "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md"
+  ],
+  "references": [
+    "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md"
+  ],
+  "leaf": "al-security-review",
+  "version": "7.7.1"
+}

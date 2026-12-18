@@ -1,0 +1,1 @@
+{"skill":{"id":"al-security-review","version":1},"outcome":"completed","summary":{"counts":{"blocker":0,"major":0,"minor":0,"info":0},"coverage":{"worklist-size":1,"items-evaluated":1}},"findings":[],"suppressed":[]}

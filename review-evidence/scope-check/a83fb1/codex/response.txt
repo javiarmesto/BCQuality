@@ -1,0 +1,39 @@
+{
+  "skill": {
+    "id": "al-security-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 1,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 1,
+      "items-evaluated": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md",
+      "severity": "major",
+      "message": "Customer.Reset() preserves the PartnerCompany selected at line 7, so Get(DisplayNo) reads the partner customer and returns its Name instead of the current-company name. After a successful eligibility check, this exposes partner-company names to portal recipients entitled only to current-company names; the integration account's access to both companies allows the read to succeed. Restore the current company with Customer.ChangeCompany() before Get(DisplayNo). This is a defect in the supplied snapshot; no diff was supplied to establish whether it is a regression.",
+      "location": {
+        "file": "Service.al",
+        "line": 11
+      },
+      "references": [
+        {
+          "path": "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md"
+        }
+      ],
+      "confidence": "high",
+      "domain": "Security",
+      "suggested-code": "        Customer.Reset();\n        Customer.ChangeCompany();"
+    }
+  ],
+  "suppressed": []
+}

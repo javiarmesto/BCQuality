@@ -1,0 +1,40 @@
+{
+  "skill": {
+    "id": "al-data-modeling-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "outcome-reason": "Reviewed the current Service.al snapshot. No historical diff was supplied, so regression attribution is unavailable. Report checks were performed manually; validators were not run.",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 0,
+      "minor": 1,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 1,
+      "items-evaluated": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "agent:vendor-save-missing-original-row-version",
+      "severity": "minor",
+      "message": "OpenName saves only the vendor number and SystemId. If another session changes the vendor's Name before confirmation, ConfirmName reloads that changed record, accepts its unchanged SystemId and overwrites the intervening name. Changes to other fields also pass undetected, violating the requirement to reject every intervening change. UpdLock protects the confirmation transaction but cannot detect changes since OpenName. Save Vendor.SystemRowVersion in a BigInteger alongside SavedId during OpenName, then compare both against the row retrieved under UpdLock before Validate or Modify, raising ReloadErr on either mismatch. Retain the missing-record and identity checks to reject deletion and replacement; the version check also detects replacement that preserves SystemId. The impact otherwise warrants major severity; this agent finding is capped at minor and needs a curated rule before gating.",
+      "location": {
+        "file": "Service.al",
+        "line": 25,
+        "range": {
+          "start-line": 25,
+          "end-line": 26
+        }
+      },
+      "references": [],
+      "confidence": "medium",
+      "domain": "Data Modeling",
+      "suggested-code-omission-reason": "The fix requires non-contiguous changes to global state, OpenName and ConfirmName."
+    }
+  ],
+  "suppressed": []
+}

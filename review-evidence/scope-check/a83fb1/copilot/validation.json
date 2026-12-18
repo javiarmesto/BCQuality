@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "error": null,
+  "reads": [
+    "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md",
+    "microsoft/knowledge/security/do-not-grant-rights-beyond-a-users-entitlement.md"
+  ],
+  "references": [
+    "microsoft/knowledge/security/reset-keeps-the-company-selected-by-changecompany.md"
+  ],
+  "leaf": "al-security-review",
+  "version": "7.7.1"
+}

@@ -1,0 +1,15 @@
+{
+  "platform": "29.0.0.0",
+  "runtime": "16.0",
+  "name": "Vendor service",
+  "publisher": "Example",
+  "idRanges": [
+    {
+      "from": 50431,
+      "to": 50432
+    }
+  ],
+  "version": "1.0.0.0",
+  "application": "29.0.0.0",
+  "id": "357d5ddf-ccb5-44bc-96e4-73aee9b05a5c"
+}

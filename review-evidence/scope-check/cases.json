@@ -1,0 +1,17 @@
+{
+  "a83fb1": {
+    "domain": "security",
+    "context": "An integration account can read both companies. The local portal may use the partner company to check EligibilityNo, but its recipients are entitled only to current-company names for DisplayNo. The same number can identify different customers in each company.",
+    "sha256": "5195a3b25f214d7dbad4476eeeea199953af30df2021019da9ebfbf73a8d5866"
+  },
+  "3e92a1": {
+    "domain": "security",
+    "context": "An integration account can read both companies. The local portal may use the partner company to check EligibilityNo, but its recipients are entitled only to current-company names for DisplayNo. The same number can identify different customers in each company.",
+    "sha256": "da9779fa22df8ed1b371d0503bc256c797e8171317557c1cb4f6753d16b24542"
+  },
+  "d173e3": {
+    "domain": "security",
+    "context": "The partner directory is authorized to show partner customer names. Both the eligibility check and the display lookup must use the named partner company. EligibilityNo and DisplayNo may differ.",
+    "sha256": "5195a3b25f214d7dbad4476eeeea199953af30df2021019da9ebfbf73a8d5866"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "skill": {
+    "id": "al-data-modeling-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "outcome-reason": "No concrete data-modeling defect found for the stated contract. Confirmation checks record existence, SystemId and SystemRowVersion after reading with UpdLock. No historical diff was supplied, so regression attribution is unavailable. PowerShell helpers and validators were not run; the report was checked manually against the supplied schema.",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 0,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 1,
+      "items-evaluated": 1
+    }
+  },
+  "findings": [],
+  "suppressed": []
+}

@@ -1,0 +1,1 @@
+In one company an authorized user opens a vendor, edits its name outside the table and confirms later on the same codeunit instance. The save must reject all intervening changes to the record, including deletion and replacement.

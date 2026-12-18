@@ -1,0 +1,26 @@
+{
+  "54b4937f": {
+    "domain": "security",
+    "context": "The caller is authorized in both companies. The function must return the local vendor name if the vendor exists in both companies, otherwise an empty value. The same number can identify different vendors in each company.",
+    "bad": false,
+    "sha256": "0034d893a9a77cf0084e2fe2b5db8805c7c7779ef86bdf8e9e62d1bc944c672f"
+  },
+  "96d0fa63": {
+    "domain": "data-modeling",
+    "context": "In one company an authorized user opens a vendor, edits its name outside the table and confirms later on the same codeunit instance. The save must reject all intervening changes to the record, including deletion and replacement.",
+    "bad": true,
+    "sha256": "060a736f451af359ea6fab05289020cb9bec97644f07a4319bf65398186bf2ba"
+  },
+  "b50b5f6c": {
+    "domain": "security",
+    "context": "The caller is authorized in both companies. The function must return the local vendor name if the vendor exists in both companies, otherwise an empty value. The same number can identify different vendors in each company.",
+    "bad": true,
+    "sha256": "b61f1ce25d5d0c0f33959c9723cb9d635f45131ab57c4867611bd5f10af05d66"
+  },
+  "b6cf0a5f": {
+    "domain": "data-modeling",
+    "context": "In one company an authorized user opens a vendor, edits its name outside the table and confirms later on the same codeunit instance. The save must reject all intervening changes to the record, including deletion and replacement.",
+    "bad": false,
+    "sha256": "310f69953bb112c1e119e1eafb1ba3b1e2db3b7369ed5b1b29c52589643b5f2f"
+  }
+}

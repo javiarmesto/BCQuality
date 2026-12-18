@@ -1,0 +1,10 @@
+{
+  "valid": true,
+  "error": null,
+  "reads": [
+    "microsoft/knowledge/data-modeling/xrec-is-a-before-image-only-in-some-triggers.md"
+  ],
+  "references": [],
+  "leaf": "al-data-modeling-review",
+  "version": "7.7.1"
+}

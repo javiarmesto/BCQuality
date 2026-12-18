@@ -1,0 +1,10 @@
+{
+  "valid": true,
+  "error": null,
+  "reads": [
+    "microsoft/knowledge/security/do-not-grant-rights-beyond-a-users-entitlement.md"
+  ],
+  "references": [],
+  "leaf": "al-security-review",
+  "version": "7.7.1"
+}

@@ -1,0 +1,44 @@
+{
+  "skill": {
+    "id": "al-data-modeling-review",
+    "version": 1
+  },
+  "outcome": "completed",
+  "outcome-reason": "Reviewed the supplied file snapshot. No diff or baseline was supplied, so regression status cannot be determined. Schema and semantic checks were performed manually; validators were not run.",
+  "summary": {
+    "counts": {
+      "blocker": 0,
+      "major": 1,
+      "minor": 0,
+      "info": 0
+    },
+    "coverage": {
+      "worklist-size": 1,
+      "items-evaluated": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "microsoft/knowledge/data-modeling/check-the-original-row-version-before-saving-a-detached-edit.md",
+      "severity": "major",
+      "message": "OpenName retains only the vendor's key and SystemId. An update committed before ConfirmName's fresh Get preserves that identity, so the save accepts intervening changes and overwrites a concurrent Name edit. UpdLock at confirmation cannot detect earlier updates. Retain Vendor.SystemRowVersion in a BigInteger instance variable during OpenName, then compare it alongside SystemId after the locked Get and reject any mismatch before Validate and Modify, keeping comparison and write in the same transaction.",
+      "location": {
+        "file": "Service.al",
+        "line": 25,
+        "range": {
+          "start-line": 25,
+          "end-line": 26
+        }
+      },
+      "references": [
+        {
+          "path": "microsoft/knowledge/data-modeling/check-the-original-row-version-before-saving-a-detached-edit.md"
+        }
+      ],
+      "confidence": "high",
+      "domain": "Data Modeling",
+      "suggested-code-omission-reason": "The fix requires non-contiguous changes to instance state, OpenName and ConfirmName."
+    }
+  ],
+  "suppressed": []
+}
